@@ -7,8 +7,8 @@ Structured OTA manifest repository for **ULT1MATE Updates** across multiple devi
 ```text
 <device>/
 └── <project>/
-    ├── ota.json        # Machine-readable OTA manifest consumed by Settings
-    └── changelog.md    # Human-readable release notes
+    ├── ota.json        # OTA manifest consumed by Settings
+    └── changelog.md    # Release notes
 ```
 
 ### Current Projects
