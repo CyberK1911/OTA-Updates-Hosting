@@ -1,0 +1,12 @@
+{
+  "build_run": 30,
+  "version": "V1",
+  "rom": "ColorOS_17_Global_OP_PAD_4",
+  "device": "gts9u",
+  "vendor_base": "SM-X916B_X916BXXS6EZH3",
+  "filename": "ColorOS_17_Global_gts9u_stable_V1_flashable.zip",
+  "size_bytes": 7774479043,
+  "sha256": "",
+  "changelog": "- Initial ColorOS 17 Global stable release for Galaxy Tab S9 Ultra (gts9u)\n- Integrated ULT1MATE Updates in Settings",
+  "url": ""
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ULT1MATE OTA Manifest",
+  "type": "object",
+  "required": ["build_run", "version", "rom", "device", "url"],
+  "properties": {
+    "build_run": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Monotonic build instance compared against ro.ult1mate.build.run"
+    },
+    "version": {
+      "type": "string"
+    },
+    "rom": {
+      "type": "string"
+    },
+    "device": {
+      "type": "string"
+    },
+    "vendor_base": {
+      "type": "string"
+    },
+    "filename": {
+      "type": "string"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sha256": {
+      "type": "string"
+    },
+    "changelog": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}
