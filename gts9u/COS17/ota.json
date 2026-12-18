@@ -1,12 +1,18 @@
 {
-  "build_run": 30,
-  "version": "V1",
+  "build_run": 370,
+  "version": "17.0.0.1-370",
   "rom": "ColorOS_17_Global_OP_PAD_4",
   "device": "gts9u",
   "vendor_base": "SM-X916B_X916BXXS6EZH3",
-  "filename": "ColorOS_17_Global_gts9u_stable_V1_flashable.zip",
-  "size_bytes": 7774479043,
-  "sha256": "",
-  "changelog": "- Initial ColorOS 17 Global stable release for Galaxy Tab S9 Ultra (gts9u)\n- Integrated ULT1MATE Updates in Settings",
-  "url": ""
+  "filename": "ColorOS_17_Global_gts9u_stable_V1.6_flashable.zip",
+  "size_bytes": 7871376763,
+  "sha256": "20ba15d4da466e6da098d9fb5728a068e28eee5f448a4cbfcc36fc23334f9ff7",
+  "changelog": "- ULT1MATE ColorOS 17.0.0.1-370 (V1.6 Stable)\n- Adaptive brightness AMOLED calibration & learning fixes\n- Multi-part GitHub Releases OTA download & merge support",
+  "url": "",
+  "parts": [
+    "https://github.com/CyberK1911/OTA-Updates-Hosting/releases/download/v17.0.0.1-370/ColorOS_17_Global_gts9u_stable_V1.6_flashable.zip.part00",
+    "https://github.com/CyberK1911/OTA-Updates-Hosting/releases/download/v17.0.0.1-370/ColorOS_17_Global_gts9u_stable_V1.6_flashable.zip.part01",
+    "https://github.com/CyberK1911/OTA-Updates-Hosting/releases/download/v17.0.0.1-370/ColorOS_17_Global_gts9u_stable_V1.6_flashable.zip.part02",
+    "https://github.com/CyberK1911/OTA-Updates-Hosting/releases/download/v17.0.0.1-370/ColorOS_17_Global_gts9u_stable_V1.6_flashable.zip.part03"
+  ]
 }
